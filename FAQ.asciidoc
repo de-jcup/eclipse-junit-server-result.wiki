@@ -1,0 +1,7 @@
+:toc-title: Frequently asked questions
+:toc:
+
+== Why is server result testsuite centric?
+As far as I know the junit XML result files contains system out/system error output only based for complete testsuites and not for testcases. So start point for getting information about tests is always a testsuite.
+
+A doubleclick on testsuite in JUnit server result view will bring up special console showing the output for the testsuite and also opens the JUnit view from JDT.
