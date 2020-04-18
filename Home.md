@@ -3,7 +3,7 @@
 ## About the plugin
 Please read https://github.com/de-jcup/eclipse-junit-server-result/blob/master/README.md
 
-## How to use examples
+## Examples
 ### Example 1
 At next screenshot you see a very simple scenario: 
 1. A complete folder was imported into the view  
